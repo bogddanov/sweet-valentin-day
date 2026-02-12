@@ -1,0 +1,5 @@
+<svg width="400" height="300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="100%" height="100%" fill="#ffe4e1" rx="15"/>
+  <text x="50%" y="50%" font-size="100" text-anchor="middle" dominant-baseline="middle">🥰</text>
+  <text x="50%" y="80%" font-family="Arial, sans-serif" font-size="24" text-anchor="middle" fill="#d81b60">Я тебя люблю!</text>
+</svg>
